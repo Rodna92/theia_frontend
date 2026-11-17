@@ -637,5 +637,146 @@
     "username": "Nome utente",
     "password": "Password",
     "submit": "Accedi"
+  },
+  "robotViewer": {
+    "title": "Vista 3D del robot",
+    "subtitle": "Posa del robot in tempo reale da ROS (simulazione o robot reale)",
+    "back": "Indietro",
+    "fitView": "Inquadra il robot",
+    "controls": "Trascina con il sinistro: ruota · Con il destro: sposta · Rotella: zoom",
+    "badges": {
+      "bridge": "Bridge",
+      "model": "Modello",
+      "joints": "Dati giunti",
+      "monitor": "Monitor"
+    },
+    "connection": {
+      "connecting": "connessione…",
+      "connected": "connesso",
+      "disconnected": "disconnesso"
+    },
+    "model": {
+      "waiting": "in attesa della descrizione del robot",
+      "loading": "caricamento…",
+      "ready": "caricato",
+      "readyWithErrors": "caricato, {count} mesh mancanti",
+      "error": "errore",
+      "errorDetail": "Impossibile caricare il modello del robot"
+    },
+    "joints": {
+      "live": "in tempo reale",
+      "none": "nessun dato"
+    },
+    "protocolMismatch": "Il bridge usa la versione di protocollo {version}, questa pagina si aspetta la 1. Aggiorna il bridge o il frontend.",
+    "help": {
+      "title": "Impossibile raggiungere il bridge del robot su {url}",
+      "step": "Avvialo nel container di robotica, insieme alla simulazione o al driver del robot:"
+    },
+    "table": {
+      "title": "Giunti",
+      "joint": "Giunto",
+      "deg": "gradi",
+      "rad": "rad",
+      "empty": "Nessun dato dei giunti.",
+      "source": "Sorgente"
+    },
+    "monitor": {
+      "tab": "Monitor",
+      "notRunning": "non attivo",
+      "level": {
+        "unknown": "nessun dato",
+        "ok": "OK",
+        "warn": "attenzione",
+        "critical": "critico"
+      },
+      "cause": {
+        "collision": "Collisione",
+        "workspace": "Spazio di lavoro",
+        "singularity": "Singolarità",
+        "jointLimit": "Limite giunto",
+        "speed": "Velocità giunto",
+        "robotState": "Stato robot"
+      },
+      "overlays": {
+        "collisionLines": "Linee di collisione",
+        "workspaceLine": "Distanza dal workspace",
+        "workspaceBox": "Box del workspace",
+        "tint": "Colora i link segnalati",
+        "hulls": "Modello di collisione",
+        "ellipsoids": "Ellissoidi"
+      },
+      "advisory": "Solo informativo: nessuno agisce su questi segnali. Conosce solo la geometria modellata, quindi la macchina e altri oggetti non vengono visti.",
+      "noData": "Il monitor di movimento non è attivo.",
+      "stale": "Il monitor di movimento ha smesso di pubblicare.",
+      "startHint": "Avvialo nel container robotics, accanto alla simulazione o al driver del robot:",
+      "noJointStates": "Il monitor è attivo ma non ha stati dei giunti recenti.",
+      "noValue": "nessun dato",
+      "collision": {
+        "title": "Controlli di collisione",
+        "trace": "Distanza minima, ultimo minuto",
+        "now": "ora",
+        "min": "Minima",
+        "stopping": "Dopo l'arresto",
+        "predicted": "Prevista",
+        "check": "Controllo",
+        "pair": "Coppia più vicina",
+        "noPair": "nessuna coppia in questo robot",
+        "closingHint": "Velocità di avvicinamento dei punti più vicini; negativa significa che si allontanano",
+        "ttcHint": "Tempo alla collisione alla velocità attuale"
+      },
+      "checks": {
+        "toolArm": "Utensile ↔ braccio",
+        "stand": "Braccio ↔ stand FT",
+        "arm": "Autocollisione braccio"
+      },
+      "workspace": {
+        "title": "Workspace: utensile e box",
+        "disabled": "Controllo dello spazio di lavoro disattivato.",
+        "margin": "Margine utensile",
+        "tcpSpeed": "Velocità TCP",
+        "worst": "Link utensile più vicino: {link}, faccia {face}",
+        "tcpFaces": "Distanza del TCP da ogni faccia [cm]",
+        "lineLabel": "Workspace"
+      },
+      "singularity": {
+        "title": "Singolarità",
+        "wrist": "Polso |sin q5|",
+        "elbow": "Gomito |sin q3|",
+        "shoulder": "Distanza spalla",
+        "sigmaMin": "Valore singolare minimo",
+        "hint": "Contano per i moti cartesiani; un PTP nello spazio giunti le attraversa senza effetti.",
+        "inverseCondition": "Inverso del numero di condizionamento 1/κ",
+        "inverseConditionHint": "Valore singolare minimo su massimo: 1 = si muove ugualmente in ogni direzione, 0 = singolare. Informativo, nessun flag.",
+        "inverse": {
+          "full": "Completo (scalato)",
+          "position": "Posizione",
+          "orientation": "Orientamento"
+        }
+      },
+      "ellipsoids": {
+        "position": "Posizione",
+        "orientation": "Orientamento"
+      },
+      "joints": {
+        "title": "Giunti",
+        "joint": "Giunto",
+        "margin": "Al limite",
+        "speedRatio": "del limite",
+        "noVelocities": "/joint_states non contiene velocità: velocità e previsioni non sono disponibili."
+      },
+      "robot": {
+        "title": "Controllore UR",
+        "safetyMode": "Modo di sicurezza",
+        "robotMode": "Modo robot",
+        "unavailable": "non disponibile"
+      },
+      "health": {
+        "title": "Stato del monitor",
+        "compute": "Calcolo",
+        "computeMax": "Peggiore, 3 s",
+        "jointAge": "Età stato giunti",
+        "misses": "Scadenze mancate"
+      }
+    }
   }
 }

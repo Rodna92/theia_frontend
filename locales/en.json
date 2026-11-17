@@ -637,5 +637,146 @@
     "username": "Username",
     "password": "Password",
     "submit": "Sign in"
+  },
+  "robotViewer": {
+    "title": "Robot 3D view",
+    "subtitle": "Live robot pose from ROS (simulation or real robot)",
+    "back": "Back",
+    "fitView": "Fit robot in view",
+    "controls": "Left drag: rotate · Right drag: pan · Wheel: zoom",
+    "badges": {
+      "bridge": "Bridge",
+      "model": "Model",
+      "joints": "Joint data",
+      "monitor": "Monitor"
+    },
+    "connection": {
+      "connecting": "connecting…",
+      "connected": "connected",
+      "disconnected": "disconnected"
+    },
+    "model": {
+      "waiting": "waiting for robot description",
+      "loading": "loading…",
+      "ready": "loaded",
+      "readyWithErrors": "loaded, {count} meshes missing",
+      "error": "error",
+      "errorDetail": "Could not load the robot model"
+    },
+    "joints": {
+      "live": "live",
+      "none": "no data"
+    },
+    "protocolMismatch": "The bridge uses protocol version {version}, this page expects 1. Update the bridge or the frontend.",
+    "help": {
+      "title": "Cannot reach the robot bridge at {url}",
+      "step": "Start it inside the robotics container, next to the simulation or the robot driver:"
+    },
+    "table": {
+      "title": "Joints",
+      "joint": "Joint",
+      "deg": "deg",
+      "rad": "rad",
+      "empty": "No joint data yet.",
+      "source": "Source"
+    },
+    "monitor": {
+      "tab": "Monitor",
+      "notRunning": "not running",
+      "level": {
+        "unknown": "no data",
+        "ok": "OK",
+        "warn": "warning",
+        "critical": "critical"
+      },
+      "cause": {
+        "collision": "Collision",
+        "workspace": "Workspace",
+        "singularity": "Singularity",
+        "jointLimit": "Joint limit",
+        "speed": "Joint speed",
+        "robotState": "Robot state"
+      },
+      "overlays": {
+        "collisionLines": "Collision lines",
+        "workspaceLine": "Workspace distance",
+        "workspaceBox": "Workspace box",
+        "tint": "Tint flagged links",
+        "hulls": "Collision model",
+        "ellipsoids": "Ellipsoids"
+      },
+      "advisory": "Advisory only: nothing acts on these flags. It knows only the modelled geometry, so the machine and other objects are not seen.",
+      "noData": "The motion monitor is not running.",
+      "stale": "The motion monitor stopped publishing.",
+      "startHint": "Start it inside the robotics container, next to the simulation or the robot driver:",
+      "noJointStates": "The monitor is running but has no fresh joint states.",
+      "noValue": "no data",
+      "collision": {
+        "title": "Collision checks",
+        "trace": "Minimum distance, last minute",
+        "now": "now",
+        "min": "Minimum",
+        "stopping": "After stopping",
+        "predicted": "Predicted",
+        "check": "Check",
+        "pair": "Closest pair",
+        "noPair": "no pair in this robot",
+        "closingHint": "Closing speed of the closest points; negative means moving apart",
+        "ttcHint": "Time to collision at the current speed"
+      },
+      "checks": {
+        "toolArm": "Tool ↔ arm",
+        "stand": "Arm ↔ FT stand",
+        "arm": "Arm self-collision"
+      },
+      "workspace": {
+        "title": "Workspace: tool to the box",
+        "disabled": "Workspace check disabled.",
+        "margin": "Tool margin",
+        "tcpSpeed": "TCP speed",
+        "worst": "Closest tool link: {link}, face {face}",
+        "tcpFaces": "TCP distance from each face [cm]",
+        "lineLabel": "Workspace"
+      },
+      "singularity": {
+        "title": "Singularity",
+        "wrist": "Wrist |sin q5|",
+        "elbow": "Elbow |sin q3|",
+        "shoulder": "Shoulder distance",
+        "sigmaMin": "Smallest singular value",
+        "hint": "These matter for Cartesian motions; joint-space PTP passes through them unaffected.",
+        "inverseCondition": "Inverse condition number 1/κ",
+        "inverseConditionHint": "Smallest over largest singular value: 1 = moves equally well in every direction, 0 = singular. Informative, no flag.",
+        "inverse": {
+          "full": "Full (scaled)",
+          "position": "Position",
+          "orientation": "Orientation"
+        }
+      },
+      "ellipsoids": {
+        "position": "Position",
+        "orientation": "Orientation"
+      },
+      "joints": {
+        "title": "Joints",
+        "joint": "Joint",
+        "margin": "To limit",
+        "speedRatio": "of limit",
+        "noVelocities": "/joint_states has no velocities: speeds and predictions are not available."
+      },
+      "robot": {
+        "title": "UR controller",
+        "safetyMode": "Safety mode",
+        "robotMode": "Robot mode",
+        "unavailable": "not available"
+      },
+      "health": {
+        "title": "Monitor health",
+        "compute": "Compute",
+        "computeMax": "Worst, 3 s",
+        "jointAge": "Joint state age",
+        "misses": "Deadline misses"
+      }
+    }
   }
 }

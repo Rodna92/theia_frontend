@@ -631,5 +631,146 @@
     "username": "Nombre de usuario",
     "password": "Contraseña",
     "submit": "Iniciar sesión"
+  },
+  "robotViewer": {
+    "title": "Vista 3D del robot",
+    "subtitle": "Pose del robot en tiempo real desde ROS (simulación o robot real)",
+    "back": "Atrás",
+    "fitView": "Encuadrar el robot",
+    "controls": "Arrastrar con el izquierdo: rotar · Con el derecho: desplazar · Rueda: zoom",
+    "badges": {
+      "bridge": "Bridge",
+      "model": "Modelo",
+      "joints": "Datos de articulaciones",
+      "monitor": "Monitor"
+    },
+    "connection": {
+      "connecting": "conectando…",
+      "connected": "conectado",
+      "disconnected": "desconectado"
+    },
+    "model": {
+      "waiting": "esperando la descripción del robot",
+      "loading": "cargando…",
+      "ready": "cargado",
+      "readyWithErrors": "cargado, faltan {count} mallas",
+      "error": "error",
+      "errorDetail": "No se pudo cargar el modelo del robot"
+    },
+    "joints": {
+      "live": "en vivo",
+      "none": "sin datos"
+    },
+    "protocolMismatch": "El bridge usa la versión de protocolo {version}, esta página espera la 1. Actualiza el bridge o el frontend.",
+    "help": {
+      "title": "No se puede contactar con el bridge del robot en {url}",
+      "step": "Inícialo en el contenedor de robótica, junto a la simulación o al driver del robot:"
+    },
+    "table": {
+      "title": "Articulaciones",
+      "joint": "Articulación",
+      "deg": "grados",
+      "rad": "rad",
+      "empty": "Aún no hay datos de articulaciones.",
+      "source": "Origen"
+    },
+    "monitor": {
+      "tab": "Monitor",
+      "notRunning": "no activo",
+      "level": {
+        "unknown": "sin datos",
+        "ok": "OK",
+        "warn": "advertencia",
+        "critical": "crítico"
+      },
+      "cause": {
+        "collision": "Colisión",
+        "workspace": "Espacio de trabajo",
+        "singularity": "Singularidad",
+        "jointLimit": "Límite de articulación",
+        "speed": "Velocidad de articulación",
+        "robotState": "Estado del robot"
+      },
+      "overlays": {
+        "collisionLines": "Líneas de colisión",
+        "workspaceLine": "Distancia al espacio de trabajo",
+        "workspaceBox": "Caja del espacio de trabajo",
+        "tint": "Colorear enlaces señalados",
+        "hulls": "Modelo de colisión",
+        "ellipsoids": "Elipsoides"
+      },
+      "advisory": "Solo informativo: nada actúa sobre estas señales. Solo conoce la geometría modelada, por lo que la máquina y otros objetos no se ven.",
+      "noData": "El monitor de movimiento no está activo.",
+      "stale": "El monitor de movimiento dejó de publicar.",
+      "startHint": "Inícialo dentro del contenedor robotics, junto a la simulación o al driver del robot:",
+      "noJointStates": "El monitor está activo pero no tiene estados de articulaciones recientes.",
+      "noValue": "sin datos",
+      "collision": {
+        "title": "Comprobaciones de colisión",
+        "trace": "Distancia mínima, último minuto",
+        "now": "ahora",
+        "min": "Mínima",
+        "stopping": "Tras detenerse",
+        "predicted": "Prevista",
+        "check": "Comprobación",
+        "pair": "Par más cercano",
+        "noPair": "ningún par en este robot",
+        "closingHint": "Velocidad de acercamiento de los puntos más cercanos; negativa significa que se alejan",
+        "ttcHint": "Tiempo hasta la colisión a la velocidad actual"
+      },
+      "checks": {
+        "toolArm": "Herramienta ↔ brazo",
+        "stand": "Brazo ↔ soporte FT",
+        "arm": "Autocolisión del brazo"
+      },
+      "workspace": {
+        "title": "Espacio de trabajo: herramienta a la caja",
+        "disabled": "Comprobación del espacio de trabajo desactivada.",
+        "margin": "Margen de la herramienta",
+        "tcpSpeed": "Velocidad TCP",
+        "worst": "Enlace de herramienta más cercano: {link}, cara {face}",
+        "tcpFaces": "Distancia del TCP a cada cara [cm]",
+        "lineLabel": "Espacio de trabajo"
+      },
+      "singularity": {
+        "title": "Singularidad",
+        "wrist": "Muñeca |sin q5|",
+        "elbow": "Codo |sin q3|",
+        "shoulder": "Distancia del hombro",
+        "sigmaMin": "Valor singular mínimo",
+        "hint": "Importan en movimientos cartesianos; un PTP en espacio articular las atraviesa sin efecto.",
+        "inverseCondition": "Inverso del número de condición 1/κ",
+        "inverseConditionHint": "Valor singular mínimo entre el máximo: 1 = se mueve igual en todas las direcciones, 0 = singular. Informativo, sin indicador.",
+        "inverse": {
+          "full": "Completo (escalado)",
+          "position": "Posición",
+          "orientation": "Orientación"
+        }
+      },
+      "ellipsoids": {
+        "position": "Posición",
+        "orientation": "Orientación"
+      },
+      "joints": {
+        "title": "Articulaciones",
+        "joint": "Articulación",
+        "margin": "Al límite",
+        "speedRatio": "del límite",
+        "noVelocities": "/joint_states no incluye velocidades: velocidades y predicciones no disponibles."
+      },
+      "robot": {
+        "title": "Controlador UR",
+        "safetyMode": "Modo de seguridad",
+        "robotMode": "Modo del robot",
+        "unavailable": "no disponible"
+      },
+      "health": {
+        "title": "Estado del monitor",
+        "compute": "Cálculo",
+        "computeMax": "Peor, 3 s",
+        "jointAge": "Edad del estado",
+        "misses": "Plazos incumplidos"
+      }
+    }
   }
 }

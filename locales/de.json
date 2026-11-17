@@ -631,5 +631,146 @@
     "username": "Benutzername",
     "password": "Passwort",
     "submit": "Anmelden"
+  },
+  "robotViewer": {
+    "title": "3D-Ansicht des Roboters",
+    "subtitle": "Live-Roboterpose aus ROS (Simulation oder realer Roboter)",
+    "back": "Zurück",
+    "fitView": "Roboter einpassen",
+    "controls": "Linke Maustaste ziehen: drehen · Rechte: verschieben · Mausrad: zoomen",
+    "badges": {
+      "bridge": "Bridge",
+      "model": "Modell",
+      "joints": "Gelenkdaten",
+      "monitor": "Monitor"
+    },
+    "connection": {
+      "connecting": "verbinde…",
+      "connected": "verbunden",
+      "disconnected": "getrennt"
+    },
+    "model": {
+      "waiting": "warte auf Roboterbeschreibung",
+      "loading": "lädt…",
+      "ready": "geladen",
+      "readyWithErrors": "geladen, {count} Meshes fehlen",
+      "error": "Fehler",
+      "errorDetail": "Robotermodell konnte nicht geladen werden"
+    },
+    "joints": {
+      "live": "live",
+      "none": "keine Daten"
+    },
+    "protocolMismatch": "Die Bridge verwendet Protokollversion {version}, diese Seite erwartet 1. Bridge oder Frontend aktualisieren.",
+    "help": {
+      "title": "Roboter-Bridge unter {url} nicht erreichbar",
+      "step": "Im Robotik-Container starten, zusammen mit der Simulation oder dem Robotertreiber:"
+    },
+    "table": {
+      "title": "Gelenke",
+      "joint": "Gelenk",
+      "deg": "Grad",
+      "rad": "rad",
+      "empty": "Noch keine Gelenkdaten.",
+      "source": "Quelle"
+    },
+    "monitor": {
+      "tab": "Monitor",
+      "notRunning": "läuft nicht",
+      "level": {
+        "unknown": "keine Daten",
+        "ok": "OK",
+        "warn": "Warnung",
+        "critical": "kritisch"
+      },
+      "cause": {
+        "collision": "Kollision",
+        "workspace": "Arbeitsraum",
+        "singularity": "Singularität",
+        "jointLimit": "Gelenkgrenze",
+        "speed": "Gelenkgeschwindigkeit",
+        "robotState": "Roboterzustand"
+      },
+      "overlays": {
+        "collisionLines": "Kollisionslinien",
+        "workspaceLine": "Arbeitsraum-Abstand",
+        "workspaceBox": "Arbeitsraum-Box",
+        "tint": "Gemeldete Glieder färben",
+        "hulls": "Kollisionsmodell",
+        "ellipsoids": "Ellipsoide"
+      },
+      "advisory": "Nur zur Information: Nichts reagiert auf diese Meldungen. Nur die modellierte Geometrie ist bekannt, die Maschine und andere Objekte werden nicht erfasst.",
+      "noData": "Der Bewegungsmonitor läuft nicht.",
+      "stale": "Der Bewegungsmonitor sendet nicht mehr.",
+      "startHint": "Starten Sie ihn im Robotics-Container, neben der Simulation oder dem Robotertreiber:",
+      "noJointStates": "Der Monitor läuft, hat aber keine aktuellen Gelenkzustände.",
+      "noValue": "keine Daten",
+      "collision": {
+        "title": "Kollisionsprüfungen",
+        "trace": "Minimaler Abstand, letzte Minute",
+        "now": "jetzt",
+        "min": "Minimum",
+        "stopping": "Nach dem Stopp",
+        "predicted": "Vorhergesagt",
+        "check": "Prüfung",
+        "pair": "Nächstes Paar",
+        "noPair": "kein Paar bei diesem Roboter",
+        "closingHint": "Annäherungsgeschwindigkeit der nächsten Punkte; negativ bedeutet Entfernen",
+        "ttcHint": "Zeit bis zur Kollision bei aktueller Geschwindigkeit"
+      },
+      "checks": {
+        "toolArm": "Werkzeug ↔ Arm",
+        "stand": "Arm ↔ FT-Gestell",
+        "arm": "Arm-Selbstkollision"
+      },
+      "workspace": {
+        "title": "Arbeitsraum: Werkzeug zur Box",
+        "disabled": "Arbeitsraumprüfung deaktiviert.",
+        "margin": "Werkzeug-Abstand",
+        "tcpSpeed": "TCP-Geschwindigkeit",
+        "worst": "Nächstes Werkzeugteil: {link}, Seite {face}",
+        "tcpFaces": "TCP-Abstand zu jeder Seite [cm]",
+        "lineLabel": "Arbeitsraum"
+      },
+      "singularity": {
+        "title": "Singularität",
+        "wrist": "Handgelenk |sin q5|",
+        "elbow": "Ellbogen |sin q3|",
+        "shoulder": "Schulterabstand",
+        "sigmaMin": "Kleinster Singulärwert",
+        "hint": "Relevant für kartesische Bewegungen; ein PTP im Gelenkraum durchläuft sie ohne Wirkung.",
+        "inverseCondition": "Inverse Konditionszahl 1/κ",
+        "inverseConditionHint": "Kleinster durch größten Singulärwert: 1 = in jede Richtung gleich beweglich, 0 = singulär. Nur zur Information.",
+        "inverse": {
+          "full": "Gesamt (skaliert)",
+          "position": "Position",
+          "orientation": "Orientierung"
+        }
+      },
+      "ellipsoids": {
+        "position": "Position",
+        "orientation": "Orientierung"
+      },
+      "joints": {
+        "title": "Gelenke",
+        "joint": "Gelenk",
+        "margin": "Zur Grenze",
+        "speedRatio": "der Grenze",
+        "noVelocities": "/joint_states enthält keine Geschwindigkeiten: Geschwindigkeiten und Vorhersagen nicht verfügbar."
+      },
+      "robot": {
+        "title": "UR-Steuerung",
+        "safetyMode": "Sicherheitsmodus",
+        "robotMode": "Robotermodus",
+        "unavailable": "nicht verfügbar"
+      },
+      "health": {
+        "title": "Monitor-Zustand",
+        "compute": "Berechnung",
+        "computeMax": "Schlechteste, 3 s",
+        "jointAge": "Alter des Zustands",
+        "misses": "Verpasste Fristen"
+      }
+    }
   }
 }
