@@ -400,10 +400,18 @@ export class MonitorOverlay {
     );
 
     // Link tints: only what is flagged, the worst level per link.
+    // The end-effector is one group: a flagged tool link tints every tool link. This matters for more than looks: only
+    // pluvio_attach_link has a visual (its dae also draws the camera support and the D405), so tinting just
+    // attach_camera_link or camera_depth_optical_frame would show nothing.
     const tints = new Map<string, MonitorLevelValue>();
     if (this.options.tint) {
-      const raise = (link: string, level: MonitorLevelValue) => {
+      const toolLinks = this.config?.toolLinks ?? [];
+      const raiseOne = (link: string, level: MonitorLevelValue) => {
         if (level >= MonitorLevel.warn && level > (tints.get(link) ?? 0)) tints.set(link, level);
+      };
+      const raise = (link: string, level: MonitorLevelValue) => {
+        if (toolLinks.includes(link)) toolLinks.forEach((tool) => raiseOne(tool, level));
+        else raiseOne(link, level);
       };
       MONITOR_CHECKS.forEach((check) => {
         const pair = status.collision.checks[check];
